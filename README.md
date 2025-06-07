@@ -5,7 +5,7 @@
 
 Hello, my name is Piotr. I'm 19 years old, but my passion for computers and programming has been growing since my childhood. Everyday I am learning new things that I need to become a successful developer. My goal in 2025 is to get first job in tech, so if you have any offer or know anyone that may have one, please share it with me. 
 
-- 🔭 I’m currently working on [Frontend Mentor projects](https://www.frontendmentor.io/profile/PiotrPlotast), Making Full-Stack Apps.
+- 🔭 I’m currently working on Dopamine Tracker, Mobile Apps
 
 - 🌱 I’m currently learning **React, Node.Js, UI/UX**
 
@@ -18,8 +18,6 @@ Hello, my name is Piotr. I'm 19 years old, but my passion for computers and prog
 - 💬 Ask me about **HTML, CSS, JS, Tailwind, React**
 
 - 📫 How to reach me **discord: pietrell**
- 
-- ⚡ Fun fact **I like both dogs and cats.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
