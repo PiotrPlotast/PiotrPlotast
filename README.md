@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Pietrell</h1>
+<h1 align="center">Hi 👋, I'm Piotr</h1>
 <h3 align="center">A passionate Junior Full-Stack Developer from Poland</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=piotrplotast&label=Profile%20views&color=0e75b6&style=flat" alt="piotrplotast" /> </p>
