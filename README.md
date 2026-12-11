@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=piotrplotast&label=Profile%20views&color=0e75b6&style=flat" alt="piotrplotast" /> </p>
 
-Hello, my name is Piotr. I'm 20 years old, but my passion for computers and programming has been growing since my childhood. Everyday I am learning new things that I need to become a successful developer. My goal in 2025 is to get first job in tech, so if you have any offer or know anyone that may have one, please share it with me. 
+Hello, my name is Piotr. I'm 20 years old, but my passion for computers and programming has been growing since my childhood. Everyday I am learning new things that I need to become a successful developer. My goal in 2027 is to get first job in tech.
 
 - 🔭 I’m currently working on everything I find interesting in IT. React, React Native, Python, C, DSA, Node.js, Cyber Security, Data Science.
 
@@ -11,7 +11,7 @@ Hello, my name is Piotr. I'm 20 years old, but my passion for computers and prog
 
 - 👯 I’m looking to collaborate on **Full-Stack projects**
 
-- 🤝 I’m looking for help with **Getting into tech in 2026**
+- 🤝 I’m looking for help with **Getting into tech in 2027**
 
 - 👨‍💻 All of my projects are available here at my github profile!
 
